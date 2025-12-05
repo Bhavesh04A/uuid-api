@@ -1,7 +1,7 @@
 const express = require("express");
 const { v4: uuidv4 } = require("uuid");
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 // Generate single UUID
 app.get("/uuid", (req, res) => {
@@ -16,5 +16,5 @@ app.get("/uuid/many", (req, res) => {
 });
 
 app.listen(port, () => {
-    console.log(`UUID API running at http://localhost:${port}`);
+    console.log(`UUID API running at port ${port}`);
 });
