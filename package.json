@@ -1,0 +1,17 @@
+{
+    "name": "uuid-api",
+    "version": "1.0.0",
+    "description": "A simple API that generates UUIDs for developers",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "keywords": ["uuid", "api", "developer", "generator"],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "express": "^5.2.1",
+        "uuid": "^13.0.0"
+    }
+}
